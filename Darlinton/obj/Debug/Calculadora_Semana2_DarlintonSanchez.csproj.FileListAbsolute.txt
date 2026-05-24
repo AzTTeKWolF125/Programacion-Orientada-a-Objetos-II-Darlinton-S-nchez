@@ -1,0 +1,10 @@
+C:\Users\ASUS TUF\Downloads\Darlinton\obj\Debug\Calculadora_Semana2_DarlintonSanchez.csproj.AssemblyReference.cache
+C:\Users\ASUS TUF\Downloads\Darlinton\obj\Debug\Calculadora_Semana2_DarlintonSanchez.Form1.resources
+C:\Users\ASUS TUF\Downloads\Darlinton\obj\Debug\Calculadora_Semana2_DarlintonSanchez.Properties.Resources.resources
+C:\Users\ASUS TUF\Downloads\Darlinton\obj\Debug\Calculadora_Semana2_DarlintonSanchez.csproj.GenerateResource.cache
+C:\Users\ASUS TUF\Downloads\Darlinton\obj\Debug\Calculadora_Semana2_DarlintonSanchez.csproj.CoreCompileInputs.cache
+C:\Users\ASUS TUF\Downloads\Darlinton\bin\Debug\Calculadora_Semana2_DarlintonSanchez.exe.config
+C:\Users\ASUS TUF\Downloads\Darlinton\bin\Debug\Calculadora_Semana2_DarlintonSanchez.exe
+C:\Users\ASUS TUF\Downloads\Darlinton\bin\Debug\Calculadora_Semana2_DarlintonSanchez.pdb
+C:\Users\ASUS TUF\Downloads\Darlinton\obj\Debug\Calculadora_Semana2_DarlintonSanchez.exe
+C:\Users\ASUS TUF\Downloads\Darlinton\obj\Debug\Calculadora_Semana2_DarlintonSanchez.pdb
